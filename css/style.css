@@ -1,0 +1,157 @@
+body {
+    background-color: #E8DFCF;
+}
+h1 {
+    color: #365C46;
+    text-align: center;
+}
+
+h2 {
+    color: #476B52;
+}
+
+h3 {
+    color: #55765D;
+}
+
+p {
+    color: #555555;
+    line-height: 1.6;
+}
+header {
+    background-color: #F7F3EA;
+    text-align: center;
+    padding: 25px;
+}
+
+header p {
+    color: #55765D;
+    font-size: 18px;
+}
+
+nav {
+    background-color: #55765D;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+section {
+    background-color: #F7F3EA;
+    margin: 25px;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+section div {
+    background-color: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 12px;
+    border: 2px solid #B7C9B5;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+button {
+    background-color: #55765D;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #365C46;
+}
+footer {
+    background-color: #365C46;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+footer h3 {
+    color: white;
+}
+
+footer p {
+    color: #F7F3EA;
+}
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+nav a:hover {
+    color: #D8E8D5;
+    text-decoration: underline;
+}
+input[type="checkbox"] {
+    accent-color: #55765D;
+    width: 17px;
+    height: 17px;
+    cursor: pointer;
+}
+
+label {
+    color: #55765D;
+    font-weight: bold;
+}
+input[type="checkbox"]:checked + label {
+    text-decoration: line-through;
+    color: #999999;
+}
+#taskProgress {
+    color: #365C46;
+    font-weight: bold;
+    font-size: 18px;
+}
+#motivation {
+    color: #55765D;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+}
+#successMessage {
+    color: #365C46;
+    background-color: #E1EBDD;
+    padding: 12px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 16px;
+}
+section div {
+    transition: 0.3s;
+}
+
+section div:hover {
+    transform: translateY(-5px);
+}
+@media (max-width: 600px) {
+    section {
+        margin: 12px;
+        padding: 15px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    header {
+        padding: 15px;
+    }
+}
+section div:has(input[type="checkbox"]:checked) {
+    border-color: #55765D;
+    background-color: #EAF1E7;
+}
+html {
+    scroll-behavior: smooth;
+}
