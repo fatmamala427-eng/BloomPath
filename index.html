@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BloomPath</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+   <header>
+    <h1>BloomPath</h1>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <p>Learn. Organize. Grow.</p>
+</header> 
+<nav>
+    <a href="#home">Home</a>
+    <a href="#university">University</a>
+    <a href="#languages">Languages</a>
+    <a href="#progress">My Progress</a>
+</nav>
+
+<section id="home">
+
+    <h2>Welcome to BloomPath!</h2>
+
+    <p>
+        Your journey to learning and personal growth starts here.
+    </p>
+
+    <p>
+        Organize your university tasks, learn new languages,
+        and achieve your daily goals.
+    </p>
+
+    <button onclick="goToTasks()">Get Started</button>
+
+</section>
+<section>
+
+    <h2>Explore Your Learning Paths</h2>
+
+    <div id="university">
+        <h3>University Life</h3>
+        <p>Organize your subjects, assignments, and exams.</p>
+    </div>
+
+    <div id="languages">
+        <h3>Language Learning</h3>
+        <p>Learn new words and improve your language skills.</p>
+    </div>
+
+    <div>
+        <h3>Personal Growth</h3>
+        <p>Build good habits and achieve your personal goals.</p>
+    </div>
+
+</section>
+<section id="tasks">
+
+    <h2>Today's Tasks</h2>
+    <p id="taskProgress">Completed: 0 / 3</p>
+    <p id="successMessage"></p>
+
+    <div>
+        <h3>Study Mathematics</h3>
+        <p>Review today's lesson and solve some exercises.</p>
+        <input type="checkbox"  onchange="updateProgress()">
+<label>Completed</label>
+    </div>
+
+    <div>
+        <h3>Learn 5 English Words</h3>
+        <p>Practice five new English words today.</p>
+        <input type="checkbox"  onchange="updateProgress()">
+<label>Completed</label>
+    </div>
+
+    <div>
+        <h3>Read for 20 Minutes</h3>
+        <p>Spend some time reading and learning something new.</p>
+        <input type="checkbox"  onchange="updateProgress()">
+<label>Completed</label>
+    </div>
+
+</section>
+<section>
+    <h2>Daily Motivation</h2>
+    <p id="motivation">Believe in yourself. Every small step matters!</p>
+    <button onclick="changeMotivation()">New Message</button>
+</section>
+<section id="progress">
+
+    <h2>My Achievement Garden</h2>
+
+    <p>Every small achievement helps your garden grow!</p>
+
+    <div>
+        <h3>🌱 Keep Learning</h3>
+        <p>Every new thing you learn helps you grow.</p>
+    </div>
+
+    <div>
+        <h3>🌸 Small Achievements</h3>
+        <p>Celebrate every task you complete.</p>
+    </div>
+
+    <div>
+        <h3>🌳 Big Goals</h3>
+        <p>Keep working towards your dreams.</p>
+    </div>
+
+</section>
+<footer>
+
+    <h3>BloomPath</h3>
+
+    <p>Learn. Organize. Grow.</p>
+
+    <p>Created by Fatima Malahifji, a student who believes in lifelong learning.</p>
+
+    <p>© 2026 Fatima Malahifji. All rights reserved.</p>
+
+</footer>
+<script>
+    function goToTasks() {
+        document.getElementById("tasks").scrollIntoView();
+    }
+
+    function updateProgress() {
+    let checkboxes = document.querySelectorAll('input[type="checkbox"]');
+    let completed = document.querySelectorAll('input[type="checkbox"]:checked').length;
+
+    document.getElementById("taskProgress").innerHTML =
+        "Completed: " + completed + " / " + checkboxes.length;
+
+    if (completed === checkboxes.length) {
+        document.getElementById("successMessage").innerHTML =
+            "Amazing! You completed all your tasks!";
+    } else {
+        document.getElementById("successMessage").innerHTML = "";
+    }
+} "Completed: " + completed + " / " + checkboxes.length;
+    
+function changeMotivation() {
+    let messages = [
+        "Believe in yourself. Every small step matters!",
+        "Never stop learning and growing!",
+        "Your hard work will bring great results!",
+        "Every day is a new chance to improve!"
+    ];
+
+    let randomMessage = Math.floor(Math.random() * messages.length);
+
+    document.getElementById("motivation").innerHTML =
+        messages[randomMessage];
+}
+</script>
+</body>
+</html>
